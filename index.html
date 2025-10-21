@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Awareness Quiz</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <div id="login-container">
+        <h2>Welcome to the Cyber Awareness Quiz</h2>
+        <form id="login-form">
+            <input type="text" id="username" placeholder="Enter your name" required>
+            <button type="submit">Start Quiz</button>
+        </form>
+    </div>
+
+    <div id="quiz-container" style="display: none;">
+        <h2>Cyber Awareness Quiz</h2>
+        <form id="quiz-form" action="content.php" method="POST">
+            <input type="hidden" id="username-input" name="username" value="">
+            <div>
+                <label>1. What is phishing?</label><br>
+                <input type="radio" name="q1" value="a"> A method to steal personal information<br>
+                <input type="radio" name="q1" value="b"> A type of software<br>
+                <input type="radio" name="q1" value="c"> A computer virus<br>
+            </div>
+            <div>
+                <label>2. What should you do if you receive an unknown email?</label><br>
+                <input type="radio" name="q2" value="a"> Open it<br>
+                <input type="radio" name="q2" value="b"> Delete it<br>
+                <input type="radio" name="q2" value="c"> Reply to it<br>
+            </div>
+            <div>
+                <label>3. What is a strong password?</label><br>
+                <input type="radio" name="q3" value="a"> Your name<br>
+                <input type="radio" name="q3" value="b"> A mix of letters, numbers, and symbols<br>
+                <input type="radio" name="q3" value="c"> 123456<br>
+            </div>
+            <div>
+                <label>4. What is malware?</label><br>
+                <input type="radio" name="q4" value="a"> A type of hardware<br>
+                <input type="radio" name="q4" value="b"> Malicious software<br>
+                <input type="radio" name="q4" value="c"> A programming language<br>
+            </div>
+            <div>
+                <label>5. How can you protect your personal information online?</label><br>
+                <input type="radio" name="q5" value="a"> Share it on social media<br>
+                <input type="radio" name="q5" value="b"> Use strong passwords and avoid sharing sensitive data<br>
+                <input type="radio" name="q5" value="c"> Save it in a public folder<br>
+            </div>
+            <div>
+                <label>6. What is a firewall?</label><br>
+                <input type="radio" name="q6" value="a"> A physical wall<br>
+                <input type="radio" name="q6" value="b"> A security system that monitors and controls network traffic<br>
+                <input type="radio" name="q6" value="c"> A type of malware<br>
+            </div>
+            <div>
+                <label>7. What is two-factor authentication?</label><br>
+                <input type="radio" name="q7" value="a"> A single password<br>
+                <input type="radio" name="q7" value="b"> A security process requiring two forms of identification<br>
+                <input type="radio" name="q7" value="c"> A type of virus<br>
+            </div>
+            <div>
+                <label>8. What should you do if your device is infected with a virus?</label><br>
+                <input type="radio" name="q8" value="a"> Ignore it<br>
+                <input type="radio" name="q8" value="b"> Install and run antivirus software<br>
+                <input type="radio" name="q8" value="c"> Share the virus<br>
+            </div>
+            <div>
+                <label>9. What is the purpose of encryption?</label><br>
+                <input type="radio" name="q9" value="a"> To make data unreadable to unauthorized users<br>
+                <input type="radio" name="q9" value="b"> To delete data<br>
+                <input type="radio" name="q9" value="c"> To create a backup<br>
+            </div>
+            <div>
+                <label>10. What is a VPN?</label><br>
+                <input type="radio" name="q10" value="a"> A virus protection network<br>
+                <input type="radio" name="q10" value="b"> A virtual private network<br>
+                <input type="radio" name="q10" value="c"> A type of malware<br>
+            </div>
+            <button type="submit">Submit Quiz</button>
+        </form>
+        <div id="score" style="display: none;"></div>
+    </div>
+
+    <script src="scripts/app.js"></script>
+</body>
+</html>

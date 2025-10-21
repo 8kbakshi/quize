@@ -1,0 +1,68 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #0d1117; /* Dark background */
+    color: #c9d1d9; /* Light text for contrast */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+#login-container, #quiz-container {
+    background: #161b22; /* Slightly lighter dark background */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+h2 {
+    color: #58a6ff; /* Cyber blue for headings */
+}
+
+input[type="text"] {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #30363d; /* Subtle border */
+    border-radius: 5px;
+    background-color: #0d1117; /* Match background */
+    color: #c9d1d9; /* Light text */
+}
+
+button {
+    background-color: #238636; /* Cyber green for buttons */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #2ea043; /* Slightly lighter green on hover */
+}
+
+form div {
+    margin: 15px 0;
+}
+
+input[type="radio"] {
+    margin-right: 10px;
+}
+
+label {
+    color: #c9d1d9; /* Light text for labels */
+}
+
+#score {
+    margin-top: 20px;
+    font-size: 18px;
+    color: #58a6ff; /* Cyber blue for score text */
+}
